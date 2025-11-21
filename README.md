@@ -30,3 +30,13 @@ cd HotelBookingApi
 2. Run the API
 dotnet run
 
+3. Testing API (using Insomnia)
+GET http://localhost:5285/api/rooms
+GET http://localhost:5285/api/bookings
+POST http://localhost:5285/api/bookings  with body:
+{
+  "guestName": "John Doe",
+  "roomId": 1,
+  "checkInDate": "2025-05-01",
+  "checkOutDate": "2025-05-03"
+}
